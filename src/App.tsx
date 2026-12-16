@@ -3,7 +3,7 @@ import type { FormEvent, ReactNode } from 'react'
 
 const nav = [['Soluções', '#solutions'], ['Como trabalhamos', '#process'], ['Sobre', '#about'], ['Contato', '#contact']]
 const contactLabel = 'Fale conosco'
-const email = 'hello@axyontech.com.br'
+const email = 'guilhermecavalcantidev@gmail.com'
 const paths = {
   arrow: 'M4 12h15m-6-6 6 6-6 6',
   diagonal: 'M6 18 18 6M8 6h10v10',
@@ -261,15 +261,15 @@ export default function App() {
       <section id="about" className={`${wrap} py-17 sm:py-22`}>
         <SectionHeading label="// 05 — SOBRE A AXYON" title="Tecnologia prática. Feita no Brasil." description="Somos uma startup de tecnologia de Recife. Nossa missão é resolver problemas reais de negócios com software pensado para quem o usa e para a operação que ele atende." />
         <div className="grid gap-4 sm:grid-cols-3">
-          {['01', '02', '03'].map((number, i) => <article key={number} data-reveal className={`${panel} overflow-hidden`}>
-            <div role="img" aria-label={`Retrato ilustrativo da equipe fundadora, perfil ${number}`} className={`relative grid aspect-[16/9] place-items-end justify-items-center overflow-hidden border-b border-white/10 ${grid} bg-[#0b1828]`}>
+          {[['Guilherme', 'Founder'], ['Alex', 'Co-founder'], ['Danilo', 'Co-founder']].map(([name, role], i) => <article key={name} data-reveal className={`${panel} overflow-hidden`}>
+            <div role="img" aria-label={`Retrato ilustrativo de ${name}, ${role}`} className={`relative grid aspect-[16/9] place-items-end justify-items-center overflow-hidden border-b border-white/10 ${grid} bg-[#0b1828]`}>
               <svg aria-hidden="true" viewBox="0 0 240 150" className="absolute bottom-0 h-full w-auto" fill="none">
                 <circle cx="120" cy="83" r="60" stroke="#516d8a" strokeOpacity=".34" strokeDasharray="3 5" />
                 <path d="M43 153c5-29 32-43 59-48h36c27 5 54 19 59 48z" fill={['#1b3450','#20344b','#152f49'][i]} stroke="#526e8b" />
                 <path d="M93 66c0-19 11-31 27-31s27 12 27 31v15c0 18-12 32-27 32S93 99 93 81z" fill="#263d56" stroke="#526e8b" />
               </svg>
             </div>
-            <div className="p-5"><Label>PERFIL / {number}</Label><h3 className="mt-2 font-display text-lg font-semibold">Equipe fundadora</h3></div>
+            <div className="p-5"><h3 className="font-display text-lg font-semibold">{name}</h3><Label>{role}</Label></div>
           </article>)}
         </div>
       </section>
@@ -287,7 +287,7 @@ export default function App() {
           <SectionHeading label="// 06 — CONTATO" title="Conte o que está dificultando sua operação." description="Fale um pouco sobre seu negócio e o problema que você quer resolver." />
           <address className="flex flex-col items-start gap-2 not-italic">
             <a href={`mailto:${email}`} className="inline-flex min-h-11 max-w-full items-center gap-3 text-sm text-muted hover:text-ink"><span className="text-cyan"><Icon name="mail" /></span><span className="min-w-0 break-all">{email}</span></a>
-            <a href="https://www.linkedin.com/company/axyon-tech/" className="inline-flex min-h-11 items-center gap-3 text-sm text-muted hover:text-ink"><span className="text-cyan"><Icon name="linkedin" /></span> LinkedIn <Icon name="diagonal" size={14} /></a>
+            <a href="https://www.linkedin.com/company/axyon_tech/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-3 text-sm text-muted hover:text-ink"><span className="text-cyan"><Icon name="linkedin" /></span> LinkedIn <Icon name="diagonal" size={14} /></a>
             <span className="inline-flex min-h-11 items-center gap-3 text-sm text-muted"><span className="text-cyan"><Icon name="pin" /></span> Recife, PE · Brasil</span>
           </address>
         </div>
